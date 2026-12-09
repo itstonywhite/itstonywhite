@@ -159,11 +159,11 @@ I enjoy understanding how things work underneath and build them myself.
             │          Engineering           │
             │               │                │
      ┌──────┴───────┐  ┌────┴───────┐  ┌─────┴────────┐
-     │ Calculus       │  │ TypeScript │  │ ML           │
-     │ Linear Alg     │  │ Next.js    │  │ Deep Learn   │
-     │ Probability    │  │ Node.js    │  │ PyTorch      │
-     │ Statistics     │  │ Databases  │  │ CV, NLP      │
-     │ Optimization   │  │ APIs       │  │ LLMs, Agents │
+     │ Calculus     │  │ TypeScript │  │ ML           │
+     │ Linear Alg   │  │ Next.js    │  │ Deep Learn   │
+     │ Probability  │  │ Node.js    │  │ PyTorch      │
+     │ Statistics   │  │ Databases  │  │ CV, NLP      │
+     │ Optimization │  │ APIs       │  │ LLMs, Agents │
      └──────────────┘  └────────────┘  └──────────────┘
 ```
 
